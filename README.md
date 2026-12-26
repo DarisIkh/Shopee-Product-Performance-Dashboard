@@ -47,6 +47,6 @@ jupyter notebook
 4. Open the Data Cleaning.ipynb file and run the cells in it.
 
 ## 👤 Author
-Kevin Febrian Widhiarta
-Mohammad Tyas Subianto
+Kevin Febrian Widhiarta,
+Mohammad Tyas Subianto,
 Daris Ikhwana Khoir Suhaya
